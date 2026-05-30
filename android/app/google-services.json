@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "907338294067",
+    "project_id": "slwa-flutter-firebase-99fdf",
+    "storage_bucket": "slwa-flutter-firebase-99fdf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:907338294067:android:8d0cfe467caed9287fd446",
+        "android_client_info": {
+          "package_name": "com.example.slwaflutterfirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBVh3PcfficTncl65gCxKma6w7tCOxmJyw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
